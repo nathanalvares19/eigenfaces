@@ -1,6 +1,6 @@
 # Eigenfaces (PCA)
 
-A model to use dimensionality reduction and build faces i guess
+A model to use dimensionality reduction and guess faces.
 
 # References
 
